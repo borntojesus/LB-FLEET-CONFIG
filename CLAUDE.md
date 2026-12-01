@@ -2,6 +2,9 @@
 
 > Ownership: OURS (borntojesus personal fleet).
 
+- **Stack:** Node.js, pnpm
+- **Status:** active — last commit 2026-11-13
+
 Fleet-wide shared toolchain config package: Prettier presets (`prettier.json`,
 `prettier-tailwind.json`), flat ESLint base (`eslint/base.mjs`), and tsconfig
 bases (`tsconfig/base.json`, `tsconfig/next.json`). Consumed as a git
